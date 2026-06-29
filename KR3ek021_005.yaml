@@ -1,0 +1,60 @@
+canonical_identifier: bkk:krp/KR3ek021/jc/v1/juan/5
+seq: 5
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 卷之五肺癰此癰先因肺痿後痿極而成肺癰口中咳吐膿血也其脈數實胸中隱痛肺脈緊數皆膿未成但數膿已成則口臭宜用消風散入男子發灰一錢清米湯下二服可痊再以太乙膏丸服之妙如風冒入則不治腸癰凡腸內生癰當驗症明白不可妄治妄治能殺人其病小腹重按之痛小便如淋時時汗出惡寒身皮錯腹皮急如腫左甚者小腸癰右甚者大腸癰則右寸洪數繞臍瘡或臍出膿或大便膿血以大黃牡丹湯尾閭癰此癰發於尾閭穴是督脈之經最痛難忍難得膿宜大托裡加乳香沒藥排膿止痛外用敷貼戒氣怒房事不然則漏而難痊臀癰臀上乃足太陽經多血少氣蓋精肉氣血罕來最痛因見虛弱即當內托補其血氣如瘡少向胯骨環跳穴者兼足少陽經少血多氣更加引經藥更妙左右相同承扶穴是也骨癰此瘡發作一二年不愈常落出骨一片或一細骨或有蛀蝕眼或三五個月落一片名曰多骨瘡非營氣不從所生乃母受孕後復感精氣故也用飛過陀僧桐油調膏攤帛貼之效腰癰此瘡發於軟肋下近腰帶脈五樞維道穴是足少陽經多氣少血寒熱焮腫痛余治一人膿出一桶余內託大補而愈左右相同內癰癰疽所生原無定處內因七情厚味挾鬱而成凡瘡生外體易治在腔子里盲膜旁作痛服藥不愈其脈重取芤數非痛脈也知有膿也以四物湯加桔柴胡香附角刺數劑膿出大便而安脾癰此癰生肩真臑俞二穴乃手太陽小腸經多血少氣乃脾受厚味所生也宜汗之經云汗之則瘡止是也毒從汗出而散宜仙方活命飲加減及引脾經藥治之托出其毒外以敷藥上之效膝癰膝外有癰是足少陽經毒多氣少血膝內有癰是足太陰經多氣少血此膝間乃樞紐骨節行動之處宜仔細治之不然令人廢矣慎之乳癰乳腫最大者曰乳發次曰乳癰初發即有頭曰乳疽令人憎寒壯熱噁心是也乳房屬足陽明胃經多血多氣乳頭屬足厥陰肝經多血少氣有孕為內吹有兒為外吹宜急散之毒舒肝氣清陽明胃氣已潰則出膿矣如婦人年五十以外氣血衰敗常時鬱悶乳中結核天陰作痛名曰乳核久之一年半載破而膿水淋漓日久不愈名曰乳漏有養螟蛉子為無乳強與吮之久則成瘡經年不愈或腐去半截似破蓮蓬樣苦楚難忍內中敗肉不去好肉不生乃陽明胃中濕熱而成名曰乳疳宜清胃熱大補血氣湯丸再加補氣血膏藥貼之加紅粉霜妙又有乳結堅硬如石數月不潰時常作痛名曰乳岩宜急散郁消腫祛毒不然難療用降霜點之如乳腦上赤腫有二三寸圍圓無頭名曰乳癤以上乳症共十款詳審明矣左右便癰此瘡發於兩腿丫內橫骨穴陰臁穴肝腎二經多血少氣令人寒熱焮腫作痛有單左單右及雙作者宜散肝經濕熱解毒初則灸妙箕疒當癰此瘡發於陰囊後穀道前乃任督脈所起之處也亦有濕熱而生或勞逸及妒精所有宜內疏內托隨症施治則安戒怒氣房事不然成漏矣有一人生此及莖中三處漏尿溺余為治好二月後因房事復發挾癰此瘡發於腋內乃手厥陰經多血少氣天池穴邊者令人寒熱大痛掌熱臂急面赤初則內疏之次則散毒托之箕門癰此瘡是足太陰脾經濕熱之毒所生其經多氣少血在股內近膝上宜內托黃耆柴胡湯加蒼朮防己等藥治之外宜敷貼隨症施治妙
+  hash: sha256:cc43f48e77e35440e858799afdf33adf64fff6334d67e995fc1a4ae067193ed2
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3ek021_jc_005-d11.h1s1}
+  - {type: 'tls:div-start', offset: 3, content: '', id: KR3ek021_jc_005-d11d2, level: 2, head_text: 肺癰}
+  - {type: 'tls:head', offset: 3, content: '', id: KR3ek021_jc_005-d11.d2.h1s1}
+  - {type: 'tls:div-end', offset: 85, content: '', id: KR3ek021_jc_005-d11d2}
+  - {type: 'tls:div-start', offset: 85, content: '', id: KR3ek021_jc_005-d11d3, level: 2, head_text: 腸癰}
+  - {type: 'tls:head', offset: 85, content: '', id: KR3ek021_jc_005-d11.d3.h1s1}
+  - {type: 'tls:div-end', offset: 167, content: '', id: KR3ek021_jc_005-d11d3}
+  - {type: 'tls:div-start', offset: 167, content: '', id: KR3ek021_jc_005-d11d4, level: 2, head_text: 尾閭癰}
+  - {type: 'tls:head', offset: 167, content: '', id: KR3ek021_jc_005-d11.d4.h1s1}
+  - {type: 'tls:div-end', offset: 218, content: '', id: KR3ek021_jc_005-d11d4}
+  - {type: 'tls:div-start', offset: 218, content: '', id: KR3ek021_jc_005-d11d5, level: 2, head_text: 臀癰}
+  - {type: 'tls:head', offset: 218, content: '', id: KR3ek021_jc_005-d11.d5.h1s1}
+  - {type: 'tls:div-end', offset: 287, content: '', id: KR3ek021_jc_005-d11d5}
+  - {type: 'tls:div-start', offset: 287, content: '', id: KR3ek021_jc_005-d11d6, level: 2, head_text: 骨癰}
+  - {type: 'tls:head', offset: 287, content: '', id: KR3ek021_jc_005-d11.d6.h1s1}
+  - {type: 'tls:div-end', offset: 358, content: '', id: KR3ek021_jc_005-d11d6}
+  - {type: 'tls:div-start', offset: 358, content: '', id: KR3ek021_jc_005-d11d7, level: 2, head_text: 腰癰}
+  - {type: 'tls:head', offset: 358, content: '', id: KR3ek021_jc_005-d11.d7.h1s1}
+  - {type: 'tls:div-end', offset: 409, content: '', id: KR3ek021_jc_005-d11d7}
+  - {type: 'tls:div-start', offset: 409, content: '', id: KR3ek021_jc_005-d11d8, level: 2, head_text: 內癰}
+  - {type: 'tls:head', offset: 409, content: '', id: KR3ek021_jc_005-d11.d8.h1s1}
+  - {type: 'tls:div-end', offset: 483, content: '', id: KR3ek021_jc_005-d11d8}
+  - {type: 'tls:div-start', offset: 483, content: '', id: KR3ek021_jc_005-d11d9, level: 2, head_text: 脾癰}
+  - {type: 'tls:head', offset: 483, content: '', id: KR3ek021_jc_005-d11.d9.h1s1}
+  - {type: 'tls:div-end', offset: 557, content: '', id: KR3ek021_jc_005-d11d9}
+  - {type: 'tls:div-start', offset: 557, content: '', id: KR3ek021_jc_005-d11d10, level: 2, head_text: 膝癰}
+  - {type: 'tls:head', offset: 557, content: '', id: KR3ek021_jc_005-d11.d10.h1s1}
+  - {type: 'tls:div-end', offset: 611, content: '', id: KR3ek021_jc_005-d11d10}
+  - {type: 'tls:div-start', offset: 611, content: '', id: KR3ek021_jc_005-d11d11, level: 2, head_text: 乳癰}
+  - {type: 'tls:head', offset: 611, content: '', id: KR3ek021_jc_005-d11.d11.h1s1}
+  - {type: 'tls:div-end', offset: 891, content: '', id: KR3ek021_jc_005-d11d11}
+  - {type: 'tls:div-start', offset: 891, content: '', id: KR3ek021_jc_005-d11d12, level: 2, head_text: 左右便癰}
+  - {type: 'tls:head', offset: 891, content: '', id: KR3ek021_jc_005-d11.d12.h1s1}
+  - {type: 'tls:div-end', offset: 946, content: '', id: KR3ek021_jc_005-d11d12}
+  - {type: 'tls:div-start', offset: 946, content: '', id: KR3ek021_jc_005-d11d13, level: 2, head_text: 箕疒當癰}
+  - {type: 'tls:head', offset: 946, content: '', id: KR3ek021_jc_005-d11.d13.h1s1}
+  - {type: 'tls:div-end', offset: 1029, content: '', id: KR3ek021_jc_005-d11d13}
+  - {type: 'tls:div-start', offset: 1029, content: '', id: KR3ek021_jc_005-d11d14, level: 2, head_text: 挾癰}
+  - {type: 'tls:head', offset: 1029, content: '', id: KR3ek021_jc_005-d11.d14.h1s1}
+  - {type: 'tls:div-end', offset: 1074, content: '', id: KR3ek021_jc_005-d11d14}
+  - {type: 'tls:div-start', offset: 1074, content: '', id: KR3ek021_jc_005-d11d15, level: 2, head_text: 箕門癰}
+  - {type: 'tls:head', offset: 1074, content: '', id: KR3ek021_jc_005-d11.d15.h1s1}
+  - {type: 'tls:div-end', offset: 1129, content: '', id: KR3ek021_jc_005-d11d15}
+metadata:
+  title: 外科啟玄
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ek021.xml
+hash: sha256:569d6684a407d1a720f9a89ef65ab3364d03629c7573e2cd4d5763b9ac335a6c
