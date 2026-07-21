@@ -17,7 +17,7 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 0, filename: KR3ek021_000-jc.yaml, hash: 'sha256:d510ad93d11d38caff8d88a13f6960d88ec580cfbaf3fb1420acc8443b4deaef'}
+  - {seq: 0, filename: KR3ek021_000-jc.yaml, hash: 'sha256:c96783e7a67b0a218d1034e3e1055163aaf50ea2f634cec9189ddc77da53f82c'}
   - {seq: 1, filename: KR3ek021_001-jc.yaml, hash: 'sha256:404d3663cab0742ace7b3156aaa9c7c9f9a361b253503cfae80eb693952f20b1'}
   - {seq: 2, filename: KR3ek021_002-jc.yaml, hash: 'sha256:f49fbb5553e2b8f4d32d0ac443ae7ecce61f803f00cf04ea2c7475f7fa2f36ae'}
   - {seq: 3, filename: KR3ek021_003-jc.yaml, hash: 'sha256:3e8ce1e024957967392e20ee700a4755bd9b2bb5789657d598d22add345e25fd'}
@@ -31,7 +31,7 @@ assets:
   - {seq: 11, filename: KR3ek021_011-jc.yaml, hash: 'sha256:fd37c4ff853e61b53911abcd9a57c74fbbafe03d3ad0216c71d3420f44a0ea0d'}
   - {seq: 12, filename: KR3ek021_012-jc.yaml, hash: 'sha256:f3f726be6b0395ddbeac9eed77d093a679cefc98eda1df84edeaef464c12f2fb'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ek021_000-jc.markers.yaml, hash: 'sha256:bac07596dc0d61f17aec58de757054e80e7c0226e021807cd442de6b65970aea'}
+  - {seq: 0, role: markers, filename: assets/KR3ek021_000-jc.markers.yaml, hash: 'sha256:5728701c1697e5741619d30d29e88888cc8a61e1065cc243062431bd930ad327'}
   - {seq: 1, role: markers, filename: assets/KR3ek021_001-jc.markers.yaml, hash: 'sha256:5c18d9615a636ebffcf8ac01753aa2a43b65f0c48e64b0a205ee8cddd32cb334'}
   - {seq: 2, role: markers, filename: assets/KR3ek021_002-jc.markers.yaml, hash: 'sha256:6d00cf5e3382ef8175f5ac78aafbf399c09a5591a75f671799e9b22b4abe4396'}
   - {seq: 3, role: markers, filename: assets/KR3ek021_003-jc.markers.yaml, hash: 'sha256:8e928595f13ae428129112aaad99c1339a8a5065cf4fcd911b21162a36ab4f52'}
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ek021_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 544
   label: 鍥斗垣申君校正外科啟玄序
@@ -59,7 +59,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ek021_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 544
     - 991
   label: 序
@@ -69,7 +69,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ek021_jc_000-d4.h1s1
     span:
-    - front
+    - body
     - 991
     - 1374
   label: 校正外科啟玄自序
@@ -79,7 +79,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ek021_jc_000-d5.h1s1
     span:
-    - front
+    - body
     - 1374
     - 1588
   label: 外科啟玄附痘科序
@@ -89,7 +89,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ek021_jc_000-d6.h1s1
     span:
-    - front
+    - body
     - 1588
     - 2158
   label: 後序
@@ -3555,4 +3555,4 @@ table_of_contents:
   label: 群方加減法
   type: section
   level: 2
-hash: sha256:61f0eb3ddf3a7343b1dc65feff727f9d508f1aa0df5846b932f36e5321e88a5e
+hash: sha256:9b83ca981e87be254c6e865b36aca3f428c81846e56d2f92f3f1002963509443
